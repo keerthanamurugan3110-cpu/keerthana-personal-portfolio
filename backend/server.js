@@ -14,9 +14,9 @@ const db = require("./config/db");
 
 // Contact routes
 const contactRoutes = require("./routers/contactRouters");
-
+const projectRoutes = require("./routers/projectRouters");
 app.use("/api/contact", contactRoutes);
-
+app.use("/api/projects", projectRoutes);
 // Home route
 app.get("/", (req, res) => {
     res.send("Keerthana's Portfolio Backend is Running!");
